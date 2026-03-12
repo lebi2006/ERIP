@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+erip_env/
+
+# ML Models (large files)
+models/*.pkl
+
+# Data files (large files)
+data/*.csv
+
+# MLflow
+mlruns/
+
+# Docker
+*.dockerignore
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+
+# Environment variables
+.env
